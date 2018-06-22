@@ -1,11 +1,31 @@
 Welcome to the blog wiki!
 
--Zeronet
+* Zeronet
 [[TIPS for Mac OSX User : How to use Zeronet with tor]]
 
--The Onem Simulator の使用関連する情報
+* The One Simulator の使用、機能実装に関連する情報
 
 https://www.netlab.tkk.fi/tutkimus/dtn/theone/ 
 http://akeranen.github.io/the-one/
 
--Javaの一般的なTIPSなど個人的なメモ
+* Javaの一般的なTIPSなど個人的なメモ
+
+** Jacard係数を利用した類似度計算
+** 楕円曲線暗号ライブラリの使用
+** JSON,Massage Pack
+
+* Andoroidの通信に関するメモ
+** Wifi Direct
+
+[implements in IBR DTM](https://github.com/ibrdtn/ibrdtn/blob/master/android/app/src/main/java/de/tubs/ibr/dtn/service/P2pManager.java)
+**Wifi Aware
+
+*Document Base Databaseに関するTIPS
+**BaseX
+***BaseXで使用するXqueryの例
+
+**mongo DB
+
+** Document Base Database のandroid/iOSでの実装に関するメモ
+
+--
