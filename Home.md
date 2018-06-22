@@ -11,6 +11,8 @@ http://akeranen.github.io/the-one/
 
 
 
+***
+
 # Javaの一般的なTIPSなど個人的なメモ
 
 ## Jacard係数を利用した類似度計算
@@ -20,13 +22,19 @@ http://akeranen.github.io/the-one/
 ## JSON,Massage Pack
 
 
+***
+
 # Andoroidの通信に関するメモ
 
 ## Wifi Direct
 [implements on IBR-DTN](https://github.com/ibrdtn/ibrdtn/blob/master/android/app/src/main/java/de/tubs/ibr/dtn/service/P2pManager.java)
 
+
+
 ##Wifi Aware
 
+
+***
 
 #Document Base Databaseに関するTIPS
 
