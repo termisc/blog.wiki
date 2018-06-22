@@ -31,18 +31,18 @@ http://akeranen.github.io/the-one/
 
 
 
-##Wifi Aware
+## Wifi Aware
 
 
 ***
 
-#Document Base Databaseに関するTIPS
+# Document Base Databaseに関するTIPS
 
-##BaseX
+## BaseX
 
-###BaseXで使用するXqueryの例
+### BaseXで使用するXqueryの例
 
-##mongo DB
+## mongo DB
 
 ### Document Base Database のandroid/iOSでの実装に関するメモ
 
