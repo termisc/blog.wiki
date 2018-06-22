@@ -14,4 +14,6 @@ Preferences > Advanced > Network > Connection
     >SOCKS Host: 127.0.0.1 port:9150
   > No Proxy for: http://127.0.0.1:43110/24
 
+
+
 Perhaps, When when our site in tor, it is easy to access from RPC   .
