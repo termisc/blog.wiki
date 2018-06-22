@@ -29,9 +29,13 @@ http://akeranen.github.io/the-one/
 
 
 #Document Base Databaseに関するTIPS
+
 ##BaseX
+
 ###BaseXで使用するXqueryの例
+
 ##mongo DB
+
 ### Document Base Database のandroid/iOSでの実装に関するメモ
 
 --
