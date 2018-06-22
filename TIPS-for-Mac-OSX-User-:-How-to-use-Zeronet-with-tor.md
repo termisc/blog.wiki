@@ -14,7 +14,7 @@ Preferences > Advanced > Network > Connection
     >SOCKS Host: 127.0.0.1 port:9150
   > No Proxy for: http://127.0.0.1:43110/24
 
-![Tor Browser Setting Screen shot](blog/post_25_Screen_Shot_2018-06-19_at_18.54.33.jpg)
+![Tor Browser Setting Screen shot](https://raw.githubusercontent.com/termisc/blog/master/post_25_Screen_Shot_2018-06-19_at_18.54.33.jpg)
 
 
 
