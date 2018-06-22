@@ -36,7 +36,7 @@ http://akeranen.github.io/the-one/
 
 ***
 
-# Document Base Databaseに関するTIPS
+# Document Oriented Database に関するTIPS
 
 ## BaseX
 
@@ -44,6 +44,6 @@ http://akeranen.github.io/the-one/
 
 ## mongo DB
 
-### Document Base Database のandroid/iOSでの実装に関するメモ
+### Document Oriented Database のandroid/iOSでの実装に関するメモ
 
 --
