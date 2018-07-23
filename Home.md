@@ -1,9 +1,4 @@
-Welcome to the blog wiki!
-
- # Zeronet
-[[TIPS for Mac OSX User : How to use Zeronet with tor]]
-
-* The One Simulator (The Opportunistic Network Environment simulator
+ # The One Simulator (The Opportunistic Network Environment simulator
 ) の使用、機能実装に関連する情報
 
 https://www.netlab.tkk.fi/tutkimus/dtn/theone/ 
@@ -30,9 +25,10 @@ c
 ## Wifi Direct
 [implements on IBR-DTN](https://github.com/ibrdtn/ibrdtn/blob/master/android/app/src/main/java/de/tubs/ibr/dtn/service/P2pManager.java)
 
-
-
 ## Wifi Aware
+
+## Google Nearby
+[Official](https://developers.google.com/nearby/)
 
 
 ***
@@ -46,5 +42,9 @@ c
 ## mongo DB
 
 ### Document Oriented Database のandroid/iOSでの実装に関するメモ
+
+ # Zeronet
+[[TIPS for Mac OSX User : How to use Zeronet with tor]]
+
 
 --
