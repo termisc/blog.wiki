@@ -16,7 +16,7 @@ http://akeranen.github.io/the-one/
 # Javaの一般的なTIPSなど個人的なメモ
 
 ## Jacard係数を利用した類似度計算
-[[Jacard係数を利用した類似度計算の実装]]
+[[Jacard係数を利用した類似度計算の実装(java)]]
 c
 ## 楕円曲線暗号ライブラリの使用
 
