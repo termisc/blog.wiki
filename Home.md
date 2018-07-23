@@ -16,8 +16,8 @@ http://akeranen.github.io/the-one/
 # Javaの一般的なTIPSなど個人的なメモ
 
 ## Jacard係数を利用した類似度計算
-*実装
-
+[[Jacard係数を利用した類似度計算の実装]]
+c
 ## 楕円曲線暗号ライブラリの使用
 
 ## JSON,Massage Pack
