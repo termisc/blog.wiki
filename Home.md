@@ -1,5 +1,4 @@
- # The One Simulator (The Opportunistic Network Environment simulator
-) の使用、機能実装に関連する情報
+ # The One Simulator (The Opportunistic Network Environment simulator) の使用、機能実装に関連する情報
 
 https://www.netlab.tkk.fi/tutkimus/dtn/theone/ 
 http://akeranen.github.io/the-one/
@@ -29,9 +28,11 @@ http://akeranen.github.io/the-one/
 
 ## Google Nearby
 [Official](https://developers.google.com/nearby/)
-##Goofle NearByを利用する
-#Nearby Sharing comes to Chrome for desktop stable build on Windows, Mac, Linux, and more
-[blog](https://www.androidsage.com/2020/07/31/nearby-sharing-comes-to-chrome-for-desktop-stable-on-windows-mac-linux/)
+## Goofle NearByを利用する
+
+
+[Nearby Sharing comes to Chrome for desktop stable build on Windows, Mac, Linux, and more]
+(https://www.androidsage.com/2020/07/31/nearby-sharing-comes-to-chrome-for-desktop-stable-on-windows-mac-linux/)
 
 
 ***
