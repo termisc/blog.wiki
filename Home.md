@@ -29,6 +29,7 @@ http://akeranen.github.io/the-one/
 ## Google Nearby
 [Official](https://developers.google.com/nearby/)
 [[ Goofle NearByを利用する]]
+
 元記事：
 [Nearby Sharing comes to Chrome for desktop stable build on Windows, Mac, Linux, and more](https://www.androidsage.com/2020/07/31/nearby-sharing-comes-to-chrome-for-desktop-stable-on-windows-mac-linux/)
 
