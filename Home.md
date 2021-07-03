@@ -12,7 +12,7 @@ http://akeranen.github.io/the-one/
 
 ## Jacard係数を利用した類似度計算
 [[Jacard係数を利用した類似度計算の実装(java)]]
-c
+
 ## 楕円曲線暗号ライブラリの使用
 
 ## JSON,Massage Pack
@@ -29,8 +29,8 @@ c
 
 ## Google Nearby
 [Official](https://developers.google.com/nearby/)
-Goofle NearByを利用する
-Nearby Sharing comes to Chrome for desktop stable build on Windows, Mac, Linux, and more
+##Goofle NearByを利用する
+#Nearby Sharing comes to Chrome for desktop stable build on Windows, Mac, Linux, and more
 [blog](https://www.androidsage.com/2020/07/31/nearby-sharing-comes-to-chrome-for-desktop-stable-on-windows-mac-linux/)
 
 
